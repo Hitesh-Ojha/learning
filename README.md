@@ -61,8 +61,27 @@ Statistical data visualization built on Matplotlib:
 - `pairplot` and `jointplot` for multivariate analysis
 - `FacetGrid` for faceted subplots
 
-### Math *(in progress)*
-Linear algebra, probability, and statistics fundamentals for ML.
+### Math
+
+Statistics fundamentals for data science:
+
+- **Frequency Distribution** — frequency tables, cumulative frequency, bar/pie chart representation
+
+- **Bivariate Analysis** — numerical vs categorical (boxplot, barplot), numerical vs numerical (scatter), categorical vs categorical (crosstab, heatmap)
+
+- **Central Tendency** — mean, median, mode; outlier sensitivity comparison between mean and median
+
+- **Measures of Spread** — range, percentiles, Interquartile Range (IQR), Mean Absolute Deviation (MAD), variance, standard deviation, robust MAD
+
+- **Box Plots** — visualizing spread and outliers via quartiles
+
+- **Probability Density Function (PDF) & Cumulative Distribution Function (CDF)** — built manually from histogram bin counts
+
+- **Normal Distribution & Z-scores** — simulating normal data, standardizing values, percentile-based interpretation
+
+- **Central Limit Theorem** — empirical verification through repeated sampling on real-world data (IPL delivery data), comparing sample mean distribution variance to population variance/n
+
+- **Probability** — marginal, joint, conditional, union, complement, law of total probability, and Bayes' theorem (see linked [Finite Probability Demonstrations](data%20science/Maths/Probability/README.md))
 
 ### Upcoming
 - Exploratory Data Analysis (EDA)
